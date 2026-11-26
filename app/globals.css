@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --paper: #fbf7ef;
+  --card: #fffdf8;
+  --ink: #2b2620;
+  --muted: #7a7064;
+  --line: #ece4d4;
+  --accent: #c2603a;
+  --accent-soft: #f6e3d6;
+  --accent-ink: #ffffff;
+}
+.dark {
+  --paper: #17140f;
+  --card: #211d17;
+  --ink: #ece4d4;
+  --muted: #a1978a;
+  --line: #342e25;
+  --accent: #e08a62;
+  --accent-soft: #3a2a20;
+  --accent-ink: #1a140f;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-ink: var(--accent-ink);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-lora), Georgia, serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.word {
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.12s;
+}
+.word:hover {
+  background: var(--accent-soft);
+}
+.word.active {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.word.saved {
+  text-decoration: underline dotted var(--accent);
+  text-underline-offset: 4px;
+}
+
+.card-shadow {
+  box-shadow: 0 1px 2px rgb(60 40 20 / 0.06), 0 8px 24px -8px rgb(60 40 20 / 0.15);
+}
