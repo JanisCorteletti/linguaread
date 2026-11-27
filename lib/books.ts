@@ -1,4 +1,5 @@
 import type { Book } from "./types";
+import gutenberg from "./gutenberg-books.json";
 
 // Sample content: original graded texts written for LinguaRead, plus short
 // public-domain excerpts with source attribution.
@@ -156,6 +157,38 @@ Niet alleen dat ik nooit iets schreef dat naar een roman geleek, maar ik heb er 
 However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.`,
       },
     ],
+  },
+  {
+    id: "de-vlegeljaren-van-pietje-bell",
+    title: "De vlegeljaren van Pietje Bell",
+    author: "Chr. van Abkoude",
+    description:
+      "Pietje Bell, de bekendste straatjongen van Rotterdam, beleeft nieuwe avonturen met zijn bende. Een vrolijk jeugdboek uit 1915 (eerste vijf hoofdstukken). Oude spelling.",
+    language: "nl",
+    genre: "Adventure",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1946)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/58563",
+    cover: { from: "#c0392b", to: "#f5b041", emoji: "🧢" },
+    chapters: gutenberg.pb.chapters,
+  },
+  {
+    id: "instituut-sparrenheide",
+    title: "Instituut Sparrenheide",
+    author: "Chr. van Abkoude",
+    description:
+      "Drie broers wonen bij een kostschool in de bossen bij Baarn en beleven spelletjes en avonturen met de andere kinderen (eerste vijf hoofdstukken). Oude spelling.",
+    language: "nl",
+    genre: "Adventure",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1946)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/61324",
+    cover: { from: "#2d6a4f", to: "#95d5b2", emoji: "🌲" },
+    chapters: gutenberg.sp.chapters,
   },
 ];
 
