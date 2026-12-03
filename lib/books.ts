@@ -190,6 +190,118 @@ However little known the feelings or views of such a man may be on his first ent
     cover: { from: "#2d6a4f", to: "#95d5b2", emoji: "🌲" },
     chapters: gutenberg.sp.chapters,
   },
+  {
+    id: "roodkapje-a2",
+    title: "Roodkapje (A2)",
+    author: "Brothers Grimm – retold by LinguaRead",
+    description:
+      "Het bekende sprookje in heel eenvoudig Nederlands: korte zinnen en veelgebruikte woorden. Dezelfde thema's als de B1- en B2-versie.",
+    language: "nl",
+    genre: "Fairy tale",
+    cefr: "A2",
+    cefrSource: "estimated",
+    license: "Original tale public domain; this retelling CC BY 4.0",
+    sourceName: "LinguaRead Originals (after Grimm)",
+    cover: { from: "#b91c1c", to: "#fca5a5", emoji: "🧺" },
+    chapters: [
+      {
+        title: "Hoofdstuk 1 – Naar grootmoeder",
+        text: `Er was eens een klein meisje. Ze had een rode muts. Daarom noemt iedereen haar Roodkapje.
+
+Op een dag zegt haar moeder: "Grootmoeder is ziek. Ze woont in het bos. Breng haar brood en een fles sap. Loop niet van de weg af."
+
+Roodkapje pakt de mand. Ze gaat naar het bos. Het is mooi weer en de vogels zingen.
+
+Dan ziet ze een grote wolf. "Goedemorgen," zegt de wolf. "Waar ga je heen?" "Ik ga naar mijn grootmoeder," zegt Roodkapje. "Zij woont in het huis bij de grote boom."
+
+De wolf denkt: dat meisje is lekker, en haar grootmoeder ook. "Kijk eens naar de bloemen," zegt hij. "Ze zijn zo mooi!" Roodkapje plukt bloemen. De wolf rent snel naar het huis.`,
+      },
+      {
+        title: "Hoofdstuk 2 – De wolf in bed",
+        text: `De wolf klopt op de deur. "Wie is daar?" vraagt grootmoeder. "Ik ben het, Roodkapje," zegt de wolf. "Kom maar binnen," zegt grootmoeder.
+
+De wolf eet de grootmoeder op. Dan doet hij haar nachtjapon aan en gaat in haar bed liggen.
+
+Even later komt Roodkapje bij het huis. De deur is open. Ze gaat naar binnen en kijkt naar het bed. "Grootmoeder, wat heb je grote oren!" "Dan kan ik je beter horen." "Wat heb je grote ogen!" "Dan kan ik je beter zien." "Wat heb je een grote mond!" "Dan kan ik je beter opeten!"
+
+De wolf springt uit bed. Roodkapje schreeuwt heel hard.
+
+Een jager loopt langs het huis. Hij hoort het geluid en komt snel binnen. Hij ziet de wolf en helpt de grootmoeder. Ze is nog gezond! Roodkapje, grootmoeder en de jager drinken samen sap. Roodkapje denkt: ik ga nooit meer van de weg af.`,
+      },
+    ],
+  },
+  {
+    id: "roodkapje-b1",
+    title: "Roodkapje (B1)",
+    author: "Brothers Grimm – retold by LinguaRead",
+    description:
+      "Hetzelfde sprookje op B1-niveau: langere zinnen, gesprekken en alledaagse uitdrukkingen. Vergelijk met de A2- en B2-versie.",
+    language: "nl",
+    genre: "Fairy tale",
+    cefr: "B1",
+    cefrSource: "estimated",
+    license: "Original tale public domain; this retelling CC BY 4.0",
+    sourceName: "LinguaRead Originals (after Grimm)",
+    cover: { from: "#9f1239", to: "#fda4af", emoji: "🧺" },
+    chapters: [
+      {
+        title: "Hoofdstuk 1 – Een gesprek in het bos",
+        text: `Aan de rand van een groot bos woonde een meisje dat altijd een rode muts droeg, omdat haar grootmoeder die voor haar had gemaakt. Iedereen in het dorp noemde haar daarom Roodkapje.
+
+Op een ochtend zei haar moeder: "Grootmoeder voelt zich al een paar dagen niet goed. Wil je een mand met brood, boter en een fles sap naar haar brengen? Blijf wel op het pad, want het bos is gevaarlijk."
+
+Roodkapje beloofde dat ze goed zou oppassen en ging op weg. Na een tijdje kwam ze een wolf tegen. Hij vroeg vriendelijk waar ze naartoe ging. "Naar mijn grootmoeder," antwoordde ze. "Ze woont in het huisje bij de oude eik, een kwartier verderop."
+
+De wolf bedacht een plan. "Heb je die mooie bloemen al gezien?" vroeg hij. "Als je een boeket meeneemt, is je grootmoeder vast blij." Roodkapje vond dat een goed idee en liep het veld in. Ondertussen rende de wolf zo snel als hij kon naar het huisje.`,
+      },
+      {
+        title: "Hoofdstuk 2 – Wat een grote ogen",
+        text: `Bij het huisje klopte de wolf op de deur en deed alsof hij Roodkapje was. Grootmoeder was te ziek om op te staan en riep dat hij gewoon binnen kon komen. Zodra hij binnen was, at de wolf haar op. Daarna trok hij haar nachtjapon aan en kroop in bed.
+
+Toen Roodkapje eindelijk aankwam, vond ze de deur open. Ze vond het vreemd dat het zo stil was. Ze liep naar het bed en zei: "Grootmoeder, wat heeft u grote oren!" "Dan kan ik je beter horen," zei de wolf. "En wat heeft u grote ogen!" "Dan kan ik je beter zien." "Maar grootmoeder, wat heeft u een grote mond!" "Dan kan ik je beter opeten!"
+
+Met één sprong stond de wolf naast het bed. Roodkapje gilde zo hard dat een jager, die toevallig langskwam, het hoorde. Hij rende naar binnen, joeg de wolf weg en bevrijdde de grootmoeder, die gelukkig niets mankeerde.
+
+Later aten ze samen brood en dronken ze sap. Roodkapje nam zich voor om nooit meer te praten met vreemden en altijd op het pad te blijven.`,
+      },
+    ],
+  },
+  {
+    id: "roodkapje-b2",
+    title: "Roodkapje (B2)",
+    author: "Brothers Grimm – retold by LinguaRead",
+    description:
+      "Het sprookje in rijker Nederlands op B2-niveau: bijzinnen, abstracte woorden en meer beschrijving. Vergelijk met de A2- en B1-versie.",
+    language: "nl",
+    genre: "Fairy tale",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Original tale public domain; this retelling CC BY 4.0",
+    sourceName: "LinguaRead Originals (after Grimm)",
+    cover: { from: "#7f1d1d", to: "#f87171", emoji: "🧺" },
+    chapters: [
+      {
+        title: "Hoofdstuk 1 – Een verleidelijk voorstel",
+        text: `Aan de zoom van een uitgestrekt bos woonde een meisje dat zo vaak een rode muts droeg, die haar grootmoeder met veel liefde had genaaid, dat de dorpelingen haar nog nauwelijks bij haar echte naam noemden. Voor hen was ze simpelweg Roodkapje.
+
+Op een ochtend vertrouwde haar moeder haar een mandje toe met brood, boter en een fles vruchtensap. "Je grootmoeder is al dagen ziek en heeft nauwelijks kracht om zelf boodschappen te doen," legde ze uit. "Ga niet van het pad af, hoe verleidelijk het bos ook lijkt, want je weet nooit wie je onderweg tegenkomt."
+
+Roodkapje beloofde het plechtig, maar ze had nog geen halve kilometer gelopen toen een wolf haar de weg versperde. Hij sprak zo beleefd en met zoveel belangstelling dat ze zonder aarzeling vertelde waar ze heen ging en waar haar grootmoeder woonde.
+
+"Wat jammer dat je geen oog hebt voor de bloemen," merkte de wolf op, terwijl hij zijn plannen smeedde. "Een boeket zou je grootmoeder ongetwijfeld opvrolijken." Het meisje liet zich overhalen, verliet het pad en raakte, tussen de bloemen, de tijd volledig uit het oog.`,
+      },
+      {
+        title: "Hoofdstuk 2 – Een ongelijke strijd",
+        text: `Terwijl Roodkapje bloemen plukte, was de wolf allang bij het huisje aangekomen. Hij klopte aan en bootste haar stem na. De zieke grootmoeder, die niets vermoedde, riep dat hij maar moest binnenkomen. Binnen enkele ogenblikken had de wolf haar verslonden, waarna hij haar nachtjapon aantrok en onder de dekens kroop.
+
+Toen Roodkapje eindelijk arriveerde, trof ze de voordeur op een kier aan, wat haar verontrustte. In het schemerige vertrek viel haar op hoe vreemd haar grootmoeder eruitzag. "Grootmoeder, wat hebt u grote oren!" riep ze uit. "Zodat ik je beter kan horen." "En wat hebt u grote ogen!" "Zodat ik je beter kan zien." "Maar wat hebt u een enorme mond!" "Zodat ik je des te sneller kan verslinden!"
+
+Op dat moment sprong de wolf uit bed. Haar doordringende kreet bereikte gelukkig een jager die in de buurt op patrouille was. Hij snelde toe, verjoeg het beest en bevrijdde de grootmoeder, die de ontmoeting ongedeerd had overleefd.
+
+Na afloop zaten ze aan tafel en spraken ze over wat er was gebeurd. Roodkapje besefte dat ze door lichtzinnigheid en naïef vertrouwen bijna het slachtoffer was geworden, en ze nam zich voor nooit meer een belofte te breken.`,
+      },
+    ],
+  },
 ];
 
 export const getBook = (id: string) => BOOKS.find((b) => b.id === id);
