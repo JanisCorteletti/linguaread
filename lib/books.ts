@@ -1,5 +1,7 @@
 import type { Book } from "./types";
 import gutenberg from "./gutenberg-books.json";
+import classics from "./gutenberg-books2.json";
+import maupassant from "./gutenberg-books3.json";
 
 // Sample content: original graded texts written for LinguaRead, plus short
 // public-domain excerpts with source attribution.
@@ -301,6 +303,86 @@ Op dat moment sprong de wolf uit bed. Haar doordringende kreet bereikte gelukkig
 Na afloop zaten ze aan tafel en spraken ze over wat er was gebeurd. Roodkapje besefte dat ze door lichtzinnigheid en naïef vertrouwen bijna het slachtoffer was geworden, en ze nam zich voor nooit meer een belofte te breken.`,
       },
     ],
+  },
+  {
+    id: "uit-het-leven-van-dik-trom",
+    title: "Uit het leven van Dik Trom",
+    author: "Cornelis Johannes Kieviet",
+    description:
+      "De dikke, goedhartige Dik Trom beleeft grappige avonturen in het dorp (eerste vijf hoofdstukken). Origineel uit 1891, oude spelling.",
+    language: "nl",
+    genre: "Adventure",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1931)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/29712",
+    cover: { from: "#b45309", to: "#fcd34d", emoji: "🍎" },
+    chapters: classics.dt,
+  },
+  {
+    id: "eline-vere",
+    title: "Eline Vere (fragment)",
+    author: "Louis Couperus",
+    description:
+      "Een Haagse roman uit 1889 over een gevoelige jonge vrouw in de hogere kringen (eerste drie hoofdstukken). Origineel, oude spelling.",
+    language: "nl",
+    genre: "Classic",
+    cefr: "C1",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1923)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/19563",
+    cover: { from: "#5b3a6b", to: "#d8b4e2", emoji: "🎭" },
+    chapters: classics.eline,
+  },
+  {
+    id: "max-havelaar",
+    title: "Max Havelaar (hoofdstuk 1–2)",
+    author: "Multatuli",
+    description:
+      "De klassieke roman uit 1860 over koffiehandel en het koloniale Indië (eerste twee hoofdstukken). Origineel, oude spelling.",
+    language: "nl",
+    genre: "Classic",
+    cefr: "C1",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1887)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/11024",
+    cover: { from: "#1f2937", to: "#6ee7b7", emoji: "☕" },
+    chapters: classics.mh.slice(0, 2),
+  },
+  {
+    id: "camera-obscura",
+    title: "Camera Obscura (fragment)",
+    author: "Hildebrand (Nicolaas Beets)",
+    description:
+      "Humoristische schetsen van het Nederlandse leven in de 19e eeuw (twee verhalen). Origineel uit 1839, oude spelling.",
+    language: "nl",
+    genre: "Classic",
+    cefr: "C1",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1903)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/15975",
+    cover: { from: "#44403c", to: "#d6d3d1", emoji: "📷" },
+    chapters: classics.co.slice(0, 2),
+  },
+  {
+    id: "la-parure",
+    title: "La Parure (The Necklace)",
+    author: "Guy de Maupassant",
+    description:
+      "Het beroemde korte verhaal uit 1884 over een vrouw die een geleend diamanten collier verliest. Volledig verhaal in het Frans (origineel).",
+    language: "fr",
+    genre: "Classic",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1893)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/14790",
+    cover: { from: "#1e3a5f", to: "#c9b8e8", emoji: "💎" },
+    chapters: maupassant.parure,
   },
 ];
 
