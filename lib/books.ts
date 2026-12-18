@@ -2,6 +2,7 @@ import type { Book } from "./types";
 import gutenberg from "./gutenberg-books.json";
 import classics from "./gutenberg-books2.json";
 import maupassant from "./gutenberg-books3.json";
+import { B1_VERSIONS } from "./b1-versions";
 
 // Sample content: original graded texts written for LinguaRead, plus short
 // public-domain excerpts with source attribution.
@@ -416,6 +417,7 @@ Na afloop zaten ze aan tafel en spraken ze over wat er was gebeurd. Roodkapje be
     cover: { from: "#4d7c0f", to: "#fde68a", emoji: "🌳" },
     chapters: maupassant.giant,
   },
+  ...B1_VERSIONS,
 ];
 
 export const getBook = (id: string) => BOOKS.find((b) => b.id === id);
