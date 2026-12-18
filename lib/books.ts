@@ -400,6 +400,22 @@ Na afloop zaten ze aan tafel en spraken ze over wat er was gebeurd. Roodkapje be
     cover: { from: "#365314", to: "#bef264", emoji: "🪟" },
     chapters: maupassant.window,
   },
+  {
+    id: "the-selfish-giant",
+    title: "The Selfish Giant",
+    author: "Oscar Wilde",
+    description:
+      "A gentle fairy tale from 1888 about a giant who keeps children out of his garden, and what happens when winter never leaves. Complete story in the original English.",
+    language: "en",
+    genre: "Fairy tale",
+    cefr: "B2",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1900)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/902",
+    cover: { from: "#4d7c0f", to: "#fde68a", emoji: "🌳" },
+    chapters: maupassant.giant,
+  },
 ];
 
 export const getBook = (id: string) => BOOKS.find((b) => b.id === id);
