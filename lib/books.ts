@@ -384,6 +384,22 @@ Na afloop zaten ze aan tafel en spraken ze over wat er was gebeurd. Roodkapje be
     cover: { from: "#1e3a5f", to: "#c9b8e8", emoji: "💎" },
     chapters: maupassant.parure,
   },
+  {
+    id: "the-open-window",
+    title: "The Open Window",
+    author: "Saki (H. H. Munro)",
+    description:
+      "A short, witty story from 1914 about a nervous visitor and a very imaginative niece. Complete story in the original English.",
+    language: "en",
+    genre: "Classic",
+    cefr: "C1",
+    cefrSource: "estimated",
+    license: "Public domain (author died 1916)",
+    sourceName: "Project Gutenberg",
+    sourceUrl: "https://www.gutenberg.org/ebooks/269",
+    cover: { from: "#365314", to: "#bef264", emoji: "🪟" },
+    chapters: maupassant.window,
+  },
 ];
 
 export const getBook = (id: string) => BOOKS.find((b) => b.id === id);
